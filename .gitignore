@@ -1,0 +1,9 @@
+# Nada de artefactos locales ni de notas de sesion
+.memsearch/
+*.iso
+*.bin
+*.cue
+*.zip
+capturas/
+__pycache__/
+*.pyc
